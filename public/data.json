@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Sage",
+    "image": "https://i.ibb.co.com/v4TDQtRD/dash.png",
+    "longDetails": "Rent Wheels – A modern car rental web app where users can browse, search, and book cars easily. Built with React, Tailwind CSS, Node.js, Express, MongoDB, and Firebase.Hybrid Authentication: Utilized Firebase for seamless identity management (Google/Email) while implementing JWTs to secure backend API routes.Protected Routes: Custom middleware to verify tokens, ensuring only authenticated users can book vehicles or view history.Real-time Updates: Dynamic car availability and booking status.",
+    "details": "Sage is a full-stack platform where users can create, organize, and share meaningful life lessons, personal growth insights, and wisdom.",
+    "techs": ["React.js", "Node.js", "Express.js", "Mongo DB", "Firebase Auth"],
+    "features": [
+      "User Authentication: Secure email/password and Google login.",
+      "Premium Access: Upgrade via Stripe to unlock premium lessons and features.",
+      "Lesson Management: Create, update, delete, and save lessons with visibility control (Public / Private) and access level (Free / Premium).",
+      "Public Lessons Browser: Explore wisdom from the community with search, filter, and sort options.",
+      "Dashboard: Personal dashboard showing stats, recent lessons, and quick actions.",
+      "Admin Panel: Manage users, moderate lessons, and track platform-wide analytics.",
+      "Responsive Design: Fully optimized for mobile, tablet, and desktop views.",
+      "Beautiful UI: Modern, visually appealing design with consistent typography, spacing, and buttons."
+    ],
+    "live": "https://digital-life-lessons-40759.web.app",
+    "gitHub": "https://github.com/nobirhoshensohag/Sage-Client.git"
+  },
+  {
+    "id": 2,
+    "name": "CleanHub",
+    "image": "https://i.ibb.co.com/zhzxt3xp/Screenshot-2026-01-05-200015.png",
+    "longDetails": "CleanHub is a community app that helps people report, track, and fix local environmental problems. It shows community stats, allows easy issue reporting, and encourages volunteering for clean-up drives.",
+    "details": "community-cleanlinesss – A modern car rental web application where users can browse, search, and book cars easily. Built with React, Tailwind CSS, Node.js, Express, MongoDB, and Firebase.",
+    "techs": ["React.js", "Node.js", "Express.js", "Mongo DB", "Firebase Auth"],
+    "features": [
+      "Browse and Search Cars: Easily browse cars",
+      "filter by categories (Sedan, SUV, Electric, Luxury, Hatchback), and search by name.",
+      "Sorting & Pagination: Sort cars by price (low → high / high → low) or posting date (newest/oldest) and load more cars seamlessly.",
+      "User Authentication: Secure login and registration system with Firebase Authentication.",
+      "Real-Time Notifications: Uses React Toastify for elegant toast alerts and SweetAlert2 for confirmation dialogs.",
+      "Interactive Contact Page: Includes contact form, office map, working hours, and professional social media links.",
+      "Responsive & Modern UI: Fully mobile-friendly, built with Tailwind CSS, Lottie React animations, and Framer Motion.",
+      "Backend Integration: Node.js, Express, and MongoDB for efficient car management, search, and booking functionality."
+    ],
+    "live": "https://community-cleanlinesss.web.app/",
+    "gitHub": "https://github.com/nobirhoshensohag/Community-Cleanliness-Client.git"
+  },
+  {
+    "id": 3,
+    "name": "EcoTrack",
+    "image": "https://i.ibb.co.com/Q7vKq5Ng/Screenshot-2026-01-05-201009.png",
+    "longDetails": "Community platform for eco-conscious individuals to explore sustainability challenges, share tips, and track personal environmental impact.",
+    "techs": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Mongo DB",
+      "Firebase Auth"
+    ],
+    "features": [
+      "Full CRUD operations for products",
+      "Real-time search functionality",
+      "Category-based filters and sorting",
+      "Clean, responsive product listing UI",
+      "Secure login & registration using Firebase Authentication",
+      "Protected routes",
+      "Session handling and state management",
+      "Built with Next.js + Tailwind CSS + DaisyUI",
+      "Toast notifications for user actions",
+      "Fully responsive and mobile-first",
+      "REST API using Node.js + Express",
+      "MongoDB database integration",
+      "Modular and scalable folder structure"
+    ],
+    "live": "https://eco-track-project.web.app/",
+    "gitHub": "https://github.com/nobirhoshensohag/Eco-Track-Client.git"
+  },
+  {
+    "id": 4,
+    "name": "HERO.IO",
+    "image": "https://i.ibb.co.com/9mrBfbxv/heroo.png",
+    "longDetails": "Productivity apps platform. Our mission is to simplify daily tasks, enhance creativity, and bring smart digital solutions to life.",
+    "details": "HERO.IO is full-stack interactive platform for learning, teaching, and exchanging skills, featuring secure authentication, dynamic routing, responsive design, built with React and Firebase.",
+    "techs": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Mongo DB",
+      "Firebase Auth"
+    ],
+    "features": [
+      "Authentication & Security",
+      "JWT Authentication for secure API access",
+      "Firebase Authentication (Email + Google Login)",
+      "Private Routes based on login state",
+      "Data & User Interaction",
+      "Search, Sort, and Filter skill providers",
+      "Booking System for reserving skill sessions",
+      "MongoDB Database",
+      "CRUD operations for skills & user data"
+    ],
+    "live": "https://hero-react-assigment.netlify.app/",
+    "gitHub": "https://github.com/nobirhoshensohag/Hero-React-assigment.git"
+  }
+]
