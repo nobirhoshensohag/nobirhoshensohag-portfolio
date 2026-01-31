@@ -20,7 +20,7 @@ export default function ShimmerButton() {
     <div className="flex items-center justify-center font-sans ">
       <style>{customCss}</style>
       <a
-        href=""
+        href="https://drive.google.com/file/d/1799RZnfF7Y1xMXTje8hgofeqIkjy_t4I/view?usp=drivesdk"
         target="_blank"
       >
         <button className="relative inline-flex items-center justify-center p-[1.5px] bg-gray-300 dark:bg-black rounded-lg overflow-hidden group cursor-pointer">
